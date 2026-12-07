@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Magic Fingers",
+    "slug": "doigts-magiques",
+    "scheme": "doigtsmagiques",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F4EEFF",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.doigtsmagiques.app"
+    },
+    "android": {
+      "package": "com.doigtsmagiques.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#F4EEFF",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-audio",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "backgroundColor": "#F4EEFF"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Magic Fingers uses the camera to count the fingers you show. No picture is ever saved."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
